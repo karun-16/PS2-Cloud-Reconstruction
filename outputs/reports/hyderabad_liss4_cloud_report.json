@@ -1,0 +1,7 @@
+{
+  "cloud_coverage_percent": 23.8195,
+  "cloud_mask": "D:\\PS2\\outputs\\hyderabad_liss4_cloud_mask.png",
+  "masked_image": "D:\\PS2\\outputs\\hyderabad_liss4_masked.png",
+  "reconstruction_status": "NOT_RUN",
+  "source_image": "D:\\PS2\\data\\samples\\hyderabad_liss4.png"
+}

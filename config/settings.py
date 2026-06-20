@@ -1,15 +1,31 @@
-"""Central project settings."""
+"""Backward-compatible project settings.
+
+New code should prefer :mod:`config.config`, but these constants remain useful
+for older imports and notebooks.
+"""
 
 from __future__ import annotations
 
-from pathlib import Path
+from .config import load_config
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = PROJECT_ROOT / "data"
-OUTPUTS_DIR = PROJECT_ROOT / "outputs"
+_CONFIG = load_config()
 
-CLOUDY_DIR = DATA_DIR / "cloudy"
-CLOUDFREE_DIR = DATA_DIR / "cloudfree"
-AUXILIARY_DIR = DATA_DIR / "auxiliary"
-MASKS_DIR = DATA_DIR / "masks"
+PROJECT_NAME = _CONFIG.project_name
+VERSION = _CONFIG.version
+PROJECT_ROOT = _CONFIG.project_root
+
+DATA_DIR = _CONFIG.dataset_paths.root
+CLOUDY_DIR = _CONFIG.dataset_paths.cloudy
+CLOUDFREE_DIR = _CONFIG.dataset_paths.cloudfree
+AUXILIARY_DIR = _CONFIG.dataset_paths.auxiliary
+MASKS_DIR = _CONFIG.dataset_paths.masks
+SAMPLES_DIR = _CONFIG.dataset_paths.samples
+
+OUTPUTS_DIR = _CONFIG.output_paths.root
+OUTPUT_MASKS_DIR = _CONFIG.output_paths.masks
+PREDICTIONS_DIR = _CONFIG.output_paths.predictions
+REPORTS_DIR = _CONFIG.output_paths.reports
+CHECKPOINTS_DIR = _CONFIG.output_paths.checkpoints
+LOGS_DIR = _CONFIG.output_paths.logs
+VISUALIZATIONS_DIR = _CONFIG.output_paths.visualizations

@@ -1,0 +1,7 @@
+{
+  "cloud_coverage_percent": 6.5241,
+  "cloud_mask": "D:\\PS2\\outputs\\1_tirupati_liss4_cloud_mask.png",
+  "masked_image": "D:\\PS2\\outputs\\1_tirupati_liss4_masked.png",
+  "reconstruction_status": "NOT_RUN",
+  "source_image": "D:\\PS2\\data\\samples\\1_tirupati_liss4.png"
+}
